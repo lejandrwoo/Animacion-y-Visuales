@@ -1,6 +1,13 @@
 ## INSTRUMENTO VIRTUAL
 
-https://lejandrwoo.github.io/alejosimulacion/
+
+## RESULTADO FINAL:
+
+
+
+
+https://github.com/user-attachments/assets/fa2c2741-db7c-4f74-94ed-45b72ab54912
+
 
 La experiencia está dividida en dos modos principales: el Modo LAB, que despliega la interfaz gráfica con las instrucciones de control y el panel de monitoreo táctico, y el Modo PERFORMANCE, el cual se activa o desactiva con la tecla P.
 
@@ -28,14 +35,6 @@ https://github.com/user-attachments/assets/3d7dcd01-ffa3-4324-80c7-61a9d45a05fd
 <img width="736" height="1104" alt="Thermal Orchid Aesthetic 🌺 Infrared Floral Art" src="https://github.com/user-attachments/assets/b5085970-672a-451d-8916-4e25ac3f431e" />
 <img width="586" height="628" alt="descarga (4)" src="https://github.com/user-attachments/assets/0de89222-f486-45c4-bc5c-00cb72309ec6" />
 <img width="736" height="736" alt="descarga (5)" src="https://github.com/user-attachments/assets/f598869d-18b0-432e-9628-13c0aee00eb5" />
-
-## RESULTADO FINAL:
-
-
-
-
-https://github.com/user-attachments/assets/fa2c2741-db7c-4f74-94ed-45b72ab54912
-
 
 
 
