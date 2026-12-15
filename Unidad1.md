@@ -1,26 +1,3 @@
-## Actividad 2
-https://github.com/user-attachments/assets/0bece519-cb56-4c3e-909a-ad8407de881f
-
-## Actividad 3
-### En tus propias palabras cuál es la diferencia entre una distribución uniforme y una no uniforme de números aleatorios.
-- La distribucion uniforme maneja la misma probabilidad a lo que se genera, ejemplo: puntos, y la no uniforme le da prioridad a algunos valores mas que otros.
-### Modifica el código de la caminata aleatoria para que utilice una distribución no uniforme, favoreciendo el movimiento hacia la derecha.
-<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/9d45a8b5-11ac-4985-b8ea-99d92babd2d4" />
-
-## Actividad 4
-
-
-https://github.com/user-attachments/assets/4a839f97-dc7d-4059-9de9-3c75b61e8f09
-
-
-## Actividad 5
-
-
-https://github.com/user-attachments/assets/d3289c71-5cb8-4d9a-a55a-009d252d9d34
-
-
-## Actividad 6
-<img width="1917" height="842" alt="image" src="https://github.com/user-attachments/assets/d2f4a794-f624-48db-9609-354ad7dc03d2" />
 
 ## RETO
 <img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/fc21f828-0700-48e8-a8de-19ed8c73ed87" />
@@ -49,10 +26,6 @@ Lo usé para crear las corrientes del agua y el nado orgánico de los peces.
 Para que de la nada metan un salto y vayan a otra burbuja.
 ### Las distribuciones de probabilidad: 
 Para ir combinando la aleatoriedad de las posiciones, tamaños de burbujas y comportamientos de todo el ecosistema.
-
-
-## Autoevaluación
-<img width="937" height="667" alt="autoevaluacion" src="https://github.com/user-attachments/assets/b61e26f8-d25f-47e7-a4e1-3ec86f8edd1c" />
 
 
 
