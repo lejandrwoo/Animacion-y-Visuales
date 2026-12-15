@@ -41,8 +41,4 @@ https://github.com/user-attachments/assets/fa2c2741-db7c-4f74-94ed-45b72ab54912
 
 
 
-### Autoevaluación
-<img width="1028" height="620" alt="image" src="https://github.com/user-attachments/assets/abb7c141-9577-45d3-839c-257b8bf48e2f" />
-
-## NOTA: 4,2
 
